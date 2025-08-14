@@ -1,0 +1,193 @@
+.cta {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
+  color: white;
+}
+
+.ctaContent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.ctaTitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 1.5rem;
+}
+
+.ctaDescription {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.ctaPhone {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.phoneIcon {
+  font-size: 1.5rem;
+  color: white;
+}
+
+.phoneNumber {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.phoneNumber:hover {
+  color: rgba(255, 255, 255, 0.8);
+  transform: scale(1.05);
+}
+
+.ctaButtons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.ctaBtn {
+  background-color: white;
+  color: var(--primary-color);
+  border-color: white;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ctaBtn:hover {
+  background-color: var(--background-light);
+  border-color: var(--background-light);
+  color: var(--primary-color);
+}
+
+.whatsappBtn {
+  color: white;
+  border-color: white;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.whatsappBtn:hover {
+  background-color: white;
+  color: var(--primary-color);
+}
+
+.ctaVisual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ctaImage {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.imagePlaceholder {
+  font-size: 6rem;
+  color: white;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .ctaTitle {
+    font-size: 2.25rem;
+  }
+  
+  .ctaImage {
+    width: 280px;
+    height: 280px;
+  }
+  
+  .imagePlaceholder {
+    font-size: 5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .ctaContent {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+  }
+  
+  .ctaTitle {
+    font-size: 2rem;
+  }
+  
+  .ctaDescription {
+    font-size: 1.1rem;
+  }
+  
+  .ctaPhone {
+    justify-content: center;
+  }
+  
+  .ctaButtons {
+    justify-content: center;
+  }
+  
+  .ctaImage {
+    width: 250px;
+    height: 250px;
+    order: -1;
+  }
+  
+  .imagePlaceholder {
+    font-size: 4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .ctaTitle {
+    font-size: 1.75rem;
+  }
+  
+  .ctaDescription {
+    font-size: 1rem;
+  }
+  
+  .phoneNumber {
+    font-size: 1.25rem;
+  }
+  
+  .ctaButtons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .ctaBtn,
+  .whatsappBtn {
+    width: 100%;
+    max-width: 280px;
+    justify-content: center;
+  }
+  
+  .ctaImage {
+    width: 200px;
+    height: 200px;
+  }
+  
+  .imagePlaceholder {
+    font-size: 3rem;
+  }
+} 
